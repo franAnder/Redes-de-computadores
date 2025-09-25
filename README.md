@@ -10,4 +10,4 @@ Assuntos gerados, para apronfundar o conhecimento e entender como o mundo de red
 *[Protocolos da camada de rede e transporte](https://github.com/franAnder/Redes-de-computadores/wiki/Protocolos-de-Camada-de-Rede-e-Transporte)*
 
 ## Entendendo como o NAT funciona:
-*[O que faz?. Onde vivem?. O QUE COMEM?. Como sobrevivem?.]()*
+*[O que faz?. Onde vivem?. O QUE COMEM?. Como sobrevivem?.](https://github.com/franAnder/Redes-de-computadores/wiki/NAT-%E2%80%90-Network-Address-Translation)*
