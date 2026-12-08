@@ -1,13 +1,13 @@
-# Redes de computadores
-Para aprofundar o estudo e conhecimento em redes de computadores.
+# Redes de Computadores
 
-Assuntos gerados, para apronfundar o conhecimento e entender como o mundo de redes de computadores e redes de sensores funcionam.
+Material de estudo para aprofundar o conhecimento em **redes de computadores** e **redes de sensores** e entender como esse mundo funciona.
 
-### Lista dos principais protocolos de comunicação utilizados em redes de sensores:
-*[Protocolos de Comunicação em Redes de Sensores](https://github.com/franAnder/Redes-de-computadores/wiki/Redes-De-Sensores)*
+Todo o conteúdo está organizado na [Wiki do repositório](https://github.com/franAnder/Redes-de-computadores/wiki).
 
-## Protocolos de Camada de Rede e Transporte:
-*[Protocolos da camada de rede e transporte](https://github.com/franAnder/Redes-de-computadores/wiki/Protocolos-de-Camada-de-Rede-e-Transporte)*
+## Conteúdo
 
-## Entendendo como o NAT funciona:
-*[O que faz?. Onde vivem?. O QUE COMEM?. Como sobrevivem?.](https://github.com/franAnder/Redes-de-computadores/wiki/NAT-%E2%80%90-Network-Address-Translation)*
+| Tema | O que você vai encontrar |
+| --- | --- |
+| [Redes de Sensores](https://github.com/franAnder/Redes-de-computadores/wiki/Redes-De-Sensores) | Os principais protocolos de comunicação utilizados em redes de sensores. |
+| [Camadas de Rede e Transporte](https://github.com/franAnder/Redes-de-computadores/wiki/Protocolos-de-Camada-de-Rede-e-Transporte) | Protocolos das camadas de rede e de transporte. |
+| [NAT (Network Address Translation)](https://github.com/franAnder/Redes-de-computadores/wiki/NAT-%E2%80%90-Network-Address-Translation) | O que faz? Onde vive? O que come? Como sobrevive? Entenda como o NAT funciona. |
